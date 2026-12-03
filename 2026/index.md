@@ -20,7 +20,7 @@ menu:
 | 4 | Midterm week | - | - |  - | -  |  - |
 | 5 | [Sampling-based inference](https://raw.githubusercontent.com/probabll/pgms-student/main/lectures/ApproximateInference.pdf) | Monte Carlo and forward sampling | Sampling-based inference in Python | Markov chain Monte Carlo | Exam-like exercises (sampling-based inference) | P4 |
 | 6 | [Learning BNs](https://raw.githubusercontent.com/probabll/pgms-student/main/lectures/LearningBNs.pdf) | BNs (learning) |  BN learning in Python | Unobserved variables | Exam-like exercises (BN learning) | P5 |
-| 7 | Learning MNs | MNs (learning) |  MN learning in Python | Unobserved variables \| Course overview | Exam-like exercises (MN learning) |  P6 |
+| 7 | [Learning MNs](https://raw.githubusercontent.com/probabll/pgms-student/main/lectures/LearningMNs.pdf) | MNs (learning) |  MN learning in Python | Unobserved variables \| Course overview | Exam-like exercises (MN learning) |  P6 |
 | 8 | Endterm week | - | - | - | - | - |
 
 
